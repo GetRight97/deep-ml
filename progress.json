@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-13T09:32:28.189Z",
+  "items": {
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-13T09:32:23.440Z",
+      "last_pushed_at": "2026-12-13T09:32:23.440Z",
+      "language": "python",
+      "lines": 13
+    }
+  }
+}
