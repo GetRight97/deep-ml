@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**1** solved · 0 problems · 0 labs · 0 math · 1 intuition
+**2** solved · 1 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://GetRight97.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Implement K-Fold Cross-Validation](https://www.deep-ml.com/problems/18) | medium | 2026-12-14 | [solution](problems/0018-implement-k-fold-cross-validation) |
 
 ## Intuition
 
