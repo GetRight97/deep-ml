@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:53:14.452Z",
+  "generated_at": "2026-12-16T17:41:43.560Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-14T15:53:13.735Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:20": {
+      "kind": "problem",
+      "id": "20",
+      "title": "Decision Tree Learning",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/20",
+      "path": "problems/0020-decision-tree-learning",
+      "first_solved_at": "2026-12-16T17:41:43.175Z",
+      "last_pushed_at": "2026-12-16T17:41:43.175Z",
+      "language": "python",
+      "lines": 120
     }
   }
 }
