@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 3 problems · 0 labs · 0 math · 1 intuition
+**5** solved · 4 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -15,6 +15,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement K-Fold Cross-Validation](https://www.deep-ml.com/problems/18) | medium | 2026-12-14 | [solution](problems/0018-implement-k-fold-cross-validation) |
 | [Random Forest Fit from Scratch](https://www.deep-ml.com/problems/807) | medium | 2026-12-19 | [solution](problems/0807-random-forest-fit-from-scratch) |
 | [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-12-16 | [solution](problems/0020-decision-tree-learning) |
+| [Implement AdaBoost Fit Method](https://www.deep-ml.com/problems/38) | hard | 2026-12-21 | [solution](problems/0038-implement-adaboost-fit-method) |
 
 ## Intuition
 
