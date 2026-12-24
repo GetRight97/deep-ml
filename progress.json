@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:02:45.026Z",
+  "generated_at": "2026-12-24T08:05:25.615Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -75,9 +75,9 @@
       "url": "https://www.deep-ml.com/problems/1224",
       "path": "problems/1224-single-linear-neuron-forward",
       "first_solved_at": "2026-12-24T07:02:44.309Z",
-      "last_pushed_at": "2026-12-24T07:02:44.309Z",
+      "last_pushed_at": "2026-12-24T08:05:24.882Z",
       "language": "python",
-      "lines": 15
+      "lines": 23
     }
   }
 }
