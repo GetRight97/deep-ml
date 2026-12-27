@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:20:44.440Z",
+  "generated_at": "2026-12-27T11:27:18.179Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -166,7 +166,7 @@
       "url": "https://www.deep-ml.com/problems/25",
       "path": "problems/0025-single-neuron-with-backpropagation",
       "first_solved_at": "2026-12-27T11:20:44.111Z",
-      "last_pushed_at": "2026-12-27T11:20:44.111Z",
+      "last_pushed_at": "2026-12-27T11:27:18.045Z",
       "language": "python",
       "lines": 46
     }
