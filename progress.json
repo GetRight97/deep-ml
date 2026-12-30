@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:13:33.016Z",
+  "generated_at": "2026-12-30T14:16:14.827Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -182,6 +182,19 @@
       "last_pushed_at": "2026-12-30T11:13:33.259Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:1234": {
+      "kind": "problem",
+      "id": "1234",
+      "title": "One SGD Update Step",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1234",
+      "path": "problems/1234-one-sgd-update-step",
+      "first_solved_at": "2026-12-30T14:16:14.891Z",
+      "last_pushed_at": "2026-12-30T14:16:14.891Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
